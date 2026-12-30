@@ -1,0 +1,17 @@
+{
+    "id": "/cliente",
+    "name": "Manporcar - Pide tu viaje",
+    "short_name": "Manporcar",
+    "lang": "es",
+    "start_url": "/cliente",
+    "scope": "/cliente",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#1b0130",
+    "theme_color": "#1b0130",
+    "icons": [
+        { "src": "/assets/images/cliente/icono-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/assets/images/cliente/icono-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "/assets/images/cliente/icono-recortable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

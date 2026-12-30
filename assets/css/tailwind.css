@@ -7,8 +7,8 @@
 
 @layer base {
   body {
-    @apply text-sm; /* Fuente más pequeña en toda la app */
-    zoom: 0.9;      /* Zoom general (90%) */
+    @apply text-sm; /* 14px: tamaño base de la aplicación */
+    zoom: 0.9; /* Escala general de la aplicación: súbela o bájala aquí */
   }
 }
 
